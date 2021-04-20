@@ -1,0 +1,17 @@
+CMake Error at /usr/share/cmake-3.5/Modules/FindPackageHandleStandardArgs.cmake:148 (message):
+  Could NOT find Bullet (missing: BULLET_DYNAMICS_LIBRARY
+  BULLET_COLLISION_LIBRARY BULLET_MATH_LIBRARY BULLET_SOFTBODY_LIBRARY
+  BULLET_INCLUDE_DIR)
+Call Stack (most recent call first):
+  /usr/share/cmake-3.5/Modules/FindPackageHandleStandardArgs.cmake:388 (_FPHSA_FAILURE_MESSAGE)
+  /usr/share/cmake-3.5/Modules/FindBullet.cmake:95 (FIND_PACKAGE_HANDLE_STANDARD_ARGS)
+  navigation/map_server/CMakeLists.txt:11 (find_package)
+
+
+-- Configuring incomplete, errors occurred!
+See also "/home/liubintao/Project_rikirobot/build/CMakeFiles/CMakeOutput.log".
+See also "/home/liubintao/Project_rikirobot/build/CMakeFiles/CMakeError.log".
+Invoking "cmake" failed
+liubintao@cincoze-DX-1100:~/Project_rikirobot$ rosdep where-defined bullet
+https://raw.githubusercontent.com/ros/rosdistro/master/rosdep/base.yaml
+liubintao@cincoze-DX-1100:~/Project_rikirobot$ sudo apt-get install libbullet-dev
